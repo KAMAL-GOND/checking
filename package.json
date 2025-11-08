@@ -5,7 +5,10 @@
   "description": "",
   "main": "dist/main/main.js",
   "scripts": {
-    "start": "concurrently \"tsc -w\" \"nodemon --exec electron . --no-sandbox --disable-gpu --disable-software-rasterizer --disable-accelerated-video-decode --ozone-platform=x11\""
+    
+  "start": "concurrently \"tsc -w\" \"nodemon --watch dist --ignore dist/**/*.js --exec electron .\""
+
+
   },
   "keywords": [],
   "author": "",
@@ -23,3 +26,5 @@
     "concurrently": "^9.2.1"
   }
 }
+
+  
